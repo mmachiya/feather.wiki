@@ -19,9 +19,9 @@ Database + web scraping tools
 * “My Journal”
 Picture log for users to keep track of products and skin progress
 ## 2.2 Product Roadmap
-Release 1 (1st Dec): Database set up and ready for our recommendation implementation (web scrape from Ulta, Sephora, Soko Glam). Journal UI for app set up. 
-Release 2 (2nd Feb): Finalized UI for the whole App.
-Release 3 (3rd Mar): AI/ML algorithm to take the profile information and make a recommendation.
+* Release 1 (1st Dec): Database set up and ready for our recommendation implementation (web scrape from Ulta, Sephora, Soko Glam). Journal UI for app set up. 
+* Release 2 (2nd Feb): Finalized UI for the whole App.
+* Release 3 (3rd Mar): AI/ML algorithm to take the profile information and make a recommendation.
 ## 2.3 Limitations and Exclusions
 * Machine learning search/suggestion algorithm
 * Can’t replace a dermatologist
