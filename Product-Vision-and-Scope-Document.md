@@ -10,7 +10,7 @@ We are trying to help people fix their skin. Skin care comes off as very elitist
 For individuals who are concerned with their facial skin, especially young adults, the “Feather” app is an innovative, groundbreaking AI-powered software that recommends personalized selections of products, and logs the progression of facial health; unlike Curology, Feather’s recommendations are not subscription-based and allow the user to pick and choose their favorite products and routines.
 # 2. Scope, Limitations, and Roadmap
 ## 2.1 Major features
-* “Your Profile” → User-inputted data about skin type, concerns, characteristics, etc. 
+* “My Profile” → User-inputted data about skin type, concerns, characteristics, etc. 
 * “My Routine” → Personalized product recommendations based on machine-learning analysis from our collected database
 * “Search and Shop” → Database + web scraping tools
 * “My Journal” → Picture log for users to keep track of products and skin progress
