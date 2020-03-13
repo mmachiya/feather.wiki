@@ -19,7 +19,7 @@ January 13, 2020
 ## Revision History
 | Name | Date | Reason for Changes | Version |
 |------|------|--------------------|---------|
-|Kristina Tran|January 13, 2020| Initial Changes to Document|1.0|
+|Kristina Tran|January 13, 2020| Edited tools section |1.0|
 |Siriwan Sereesathien|January 13, 2020| Initial Changes to Document|1.0|
 |Mirei Machiyama|January 13, 2020| Initial Changes to Document|1.0|
 |Yash Satyavarpu|January 13, 2020| Initial Changes to Document|1.0|
@@ -31,10 +31,10 @@ This document will highlight the testing strategies and tools used in testing th
 The following section will describe the overall approach to verifying that the system meets its requirements and validates that the system meets its intended purpose. 
 ### Process and Strategies
 ***
-Unit testing will occur during the development of both our frontend and backend systems. Integration testing will occur once we successfully pass unit testing and will need to test interactions between the frontend and backend systems. After that, we will conduct a QA analysis with overall manual testing and automated testing. 
+Unit testing will occur during the development of both our frontend and backend systems. Integration testing will occur once we successfully pass unit testing and will need to test interactions between the frontend and backend systems. After that, we will conduct a QA analysis with overall manual testing and automated testing. Manual acceptance testing will be happening once the major features have been implemented. 
 ### Tools
 ***
-XCTest will be the primary testing framework used for our Swift code. XCTest will also be used to perform UI testing on the Swift portion of our application. Xcode accessibility is limited, so those who can use Xcode should be aware of testing strategies involving Swift. Additionally, the backend work, which includes webscraping, will be tested with the PyUnit testing framework.
+XCTest will be the primary testing framework used for our Swift code. XCTest will also be used to perform UI testing on the Swift portion of our application. Xcode accessibility is limited, so those who can use Xcode should be aware of testing strategies involving Swift. Additionally, the backend work, which includes webscraping, will be tested with the PyUnit testing framework. Acceptance testing will be completed manually because the current tools available for acceptance testing do not work with our version of the app as we cannot bypass system notifications with those tools and most of our acceptance criteria go through such. Instead, we will be manually recording us testing our app. 
 ### How to Set Up Tools
 ***
 XCTest is a built-in testing framework for Swift and XCode. The only necessary set up we have to do is to install the Firebase libraries on the machine. As for the PyUnit testing framework that we will have for our backend, just having Python 3 installed is all that’s necessary. 
